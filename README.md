@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة pathable للغة APL
 
 مكتبة pathable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pathable`.
